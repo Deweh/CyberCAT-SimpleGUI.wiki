@@ -16,32 +16,34 @@
 
 ![](https://i.imgur.com/5zpjRlo.png)
 
+
+<br/><br/>
 Note: Your character's stats (such as Health, Armor, etc.) can also be edited by navigating to the Player Stats tab and clicking 'Edit Additional Stats'.
 
 # Confirmed Stats
 
 ### Health
 
-Comment: Player health. 
-Confirmed working on: Player
+**Comment:** Player health.<br/>
+**Confirmed working on:** Player
 
 ### Armor
 
-Comment: Player armor. 
-Confirmed working on: Clothes, Player
+**Comment:** Player armor.<br/>
+**Confirmed working on:** Clothes, Player
 
 ### MaxSpeed
 
-Comment: Player movement speed. 
-Confirmed working on: Player
+**Comment:** Player movement speed.<br/>
+**Confirmed working on:** Player
 
 ### BaseDamage
 
-Comment: Weapon base damage. 
-Confirmed working on: Weapons
+**Comment:** Weapon base damage.<br/>
+**Confirmed working on:** Weapons
 
 ### CycleTime
 
-Comment: Cooldown between shots. (aka fire rate) 
-Confirmed working on: Weapons 
-Recommended usage: Modifier - Multiplier, Value - a decimal (for example: 0.5 for 50% faster) 
+**Comment:** Cooldown between shots. (aka fire rate)<br/>
+**Confirmed working on:** Weapons<br/>
+**Recommended usage:** Modifier - Multiplier, Value - a decimal (for example: 0.5 for 50% faster) 
