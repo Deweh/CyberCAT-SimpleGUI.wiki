@@ -47,3 +47,8 @@ Note: Your character's stats (such as Health, Armor, etc.) can also be edited by
 **Comment:** Cooldown between shots. (aka fire rate)<br/>
 **Confirmed working on:** Weapons<br/>
 **Recommended usage:** Modifier - Multiplier, Value - a decimal (for example: 0.5 for 50% faster) 
+
+### NumShotsToFire
+
+**Comment:** Number of bullets to remove from the magazine per trigger pull. Setting this to 0 will grant infinite ammo.<br/>
+**Confirmed working on:** Weapons
